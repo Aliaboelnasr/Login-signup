@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Preload critical resources -->
+    <link rel="preload" href="/css/bootstrap.min.css" as="style">
+    <link rel="preload" href="/js/main.js" as="script">
+    
+    <!-- Optimize CSS loading -->
+    <link rel="stylesheet" href="/css/bootstrap.min.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/css/style.css">
+    <title>Sign Up - Smart Login System</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="row text-center d-flex justify-content-center align-items-center flex-column">
+            <div class="box mt-5">
+                <h2 class="text-center mt-4 mb-3">Smart Login System</h2>
+                <form class="form" onsubmit="submitSignup(event)" novalidate>
+                    <div class="mb-3">
+                        <input type="text" class="form-control bg-transparent text-white" 
+                            id="Name" placeholder="Enter Your Name" required>
+                        <div class="alert alert-danger d-none"></div>
+                    </div>
+
+                    <div class="mb-3">
+                        <input type="email" class="form-control bg-transparent text-white"
+                            id="Email" placeholder="Enter Your Email" required>
+                        <div class="alert alert-danger d-none"></div>
+                    </div>
+
+                    <div class="mb-3">
+                        <input type="password" class="form-control bg-transparent text-white"
+                            id="Password" placeholder="Enter Your Password" required>
+                        <div class="alert alert-danger d-none"></div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-outline-info btn-lg px-5 mb-3">Sign Up</button>
+                    <div id="signup-message" class="message"></div>
+                </form>
+                <span class="text-white">Already have an account? <a href="index.html">Sign In</a></span>
+            </div>
+        </div>
+    </div>
+    <!-- Defer non-critical scripts -->
+    <script src="/js/bootstrap.bundle.min.js" defer></script>
+    <script src="/js/main.js" defer></script>
+</body>
+
+</html>

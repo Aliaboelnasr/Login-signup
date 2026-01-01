@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preload" href="/css/bootstrap.min.css" as="style">
+    <link rel="preload" href="/js/main.js" as="script">
+    
+    <link rel="stylesheet" href="/css/bootstrap.min.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/css/style.css">
+    <title>Login - Smart Login System</title>
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="row text-center d-flex justify-content-center align-items-center flex-column">
+            <div class="box mt-5">
+                <h2 class="text-center mt-4 mb-3">Smart Login System</h2>
+                <form class="form" onsubmit="submitSignIn(event)" novalidate>
+                    <div class="mb-3">
+                        <input type="email" class="form-control bg-transparent text-white" id="Email"
+                            placeholder="Enter Your Email" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <input type="password" class="form-control bg-transparent text-white" id="Password"
+                            placeholder="Enter Your Password" required>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-outline-info btn-lg px-5 mb-3">Login</button>
+                    <div id="signin-message" class="message"></div>
+                </form>
+                <span class="text-white">Don't have an account? <a href="index2.html">Sign Up</a></span>
+            </div>
+        </div>
+    </div>
+    <script src="/js/bootstrap.bundle.min.js" defer></script>
+    <script src="/js/main.js" defer></script>
+</body>
+
+</html>
